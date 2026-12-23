@@ -23,6 +23,12 @@ In Claude Code:
 /plugin install split-work@split-work
 ```
 
+In Codex, Cursor and other agents:
+
+```
+npx skills add MaxPrehoda/split-work
+```
+
 ## Use
 
 Ask in your own words, or run it by name:

@@ -1,0 +1,14 @@
+{
+  "name": "split-work",
+  "description": "Split one big job between several coding agents.",
+  "owner": { "name": "Max Prehoda", "url": "https://www.cadencevoice.ai" },
+  "plugins": [
+    {
+      "name": "split-work",
+      "source": "./plugins/split-work",
+      "description": "Splits one big job between several coding agents, so no two of them edit the same file.",
+      "homepage": "https://www.cadencevoice.ai/guides/run-multiple-claude-code-agents",
+      "license": "MIT"
+    }
+  ]
+}

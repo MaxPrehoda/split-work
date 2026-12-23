@@ -1,0 +1,11 @@
+{
+  "name": "split-work",
+  "displayName": "Split Work",
+  "version": "1.0.0",
+  "description": "Splits one big job between several coding agents, so no two of them edit the same file.",
+  "author": { "name": "Max Prehoda", "url": "https://www.cadencevoice.ai" },
+  "homepage": "https://www.cadencevoice.ai/guides/run-multiple-claude-code-agents",
+  "repository": "https://github.com/MaxPrehoda/split-work",
+  "license": "MIT",
+  "keywords": ["parallel", "agents", "worktrees", "planning"]
+}

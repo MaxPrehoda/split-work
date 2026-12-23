@@ -23,7 +23,14 @@ In Claude Code:
 /plugin install split-work@split-work
 ```
 
-In Codex, Cursor and other agents:
+In Codex:
+
+```
+codex plugin marketplace add MaxPrehoda/split-work
+codex plugin add split-work@split-work
+```
+
+In Cursor and other agents:
 
 ```
 npx skills add MaxPrehoda/split-work

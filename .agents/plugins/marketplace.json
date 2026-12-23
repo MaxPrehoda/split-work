@@ -1,0 +1,20 @@
+{
+  "name": "split-work",
+  "interface": {
+    "displayName": "Split Work"
+  },
+  "plugins": [
+    {
+      "name": "split-work",
+      "source": {
+        "source": "local",
+        "path": "./plugins/split-work"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Coding"
+    }
+  ]
+}

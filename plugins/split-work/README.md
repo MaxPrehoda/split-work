@@ -31,6 +31,12 @@ Ask in your own words, or run it by name:
 /split-work:split-work add team accounts with invites, billing per seat and an admin page
 ```
 
+More ways to ask:
+
+- "Which parts of this refactor can run at the same time?"
+- "Split the settings redesign between three agents and write their prompts."
+- "I have these four bugs to fix. Can I give them to four agents at once?"
+
 Then open one session per part and paste in its prompt. The prompts also work in Codex and other coding agents.
 
 ## Learn more

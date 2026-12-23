@@ -1,0 +1,5 @@
+{
+  "name": "split-work",
+  "version": "1.0.1",
+  "description": "Splits one big job between several coding agents, so no two of them edit the same file."
+}

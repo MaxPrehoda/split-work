@@ -30,6 +30,12 @@ codex plugin marketplace add MaxPrehoda/split-work
 codex plugin add split-work@split-work
 ```
 
+In Gemini CLI:
+
+```
+gemini extensions install https://github.com/MaxPrehoda/split-work
+```
+
 In Cursor and other agents:
 
 ```

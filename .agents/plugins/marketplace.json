@@ -8,7 +8,7 @@
       "name": "split-work",
       "source": {
         "source": "local",
-        "path": "./plugins/split-work"
+        "path": "./codex/split-work"
       },
       "policy": {
         "installation": "AVAILABLE",
